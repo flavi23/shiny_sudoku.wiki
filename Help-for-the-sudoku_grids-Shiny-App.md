@@ -1,8 +1,3 @@
-# Welcome to the shiny_sudoku wiki!
-
-<p>This is a university project in the form of a R package and R Shiny app, hosted on this repository.</p>
-
-
 <p><i>What does the sudoku_grids shiny app look like?</i></p>
 
 <img width="802" alt="sudoku_grid" src="https://user-images.githubusercontent.com/94618135/158033915-2983ed76-f365-4383-9356-c4429e7517e8.png">
